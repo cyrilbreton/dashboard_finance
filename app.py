@@ -191,6 +191,7 @@ tickers_portfolio = {
     "Anthropic": "ANT",
     "Applied Materials": "AMAT",
     "Arista Network": "ANET",
+    "ASML": "ASML.AS",
     "Crédit Agricole": "ACA.PA",
     "Eli Lilly": "LLY",
     "Investor AB": "INVE-B.ST",
