@@ -199,7 +199,6 @@ tickers_portfolio = {
     "Hoegh Autoliners": "HAUTO.OL",
     "Novo Nordisk": "NOV.DE",
     "Schneider Electric": "SU.PA",
-    "TotalEnergies": "TTE.PA",
     "TSMC": "TSM",
     "Visa": "V",
     "Amundi MSCI World": "DCAM.PA",
